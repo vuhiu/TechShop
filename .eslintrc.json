@@ -1,0 +1,11 @@
+{
+  "extends": ["react-app"],
+  "rules": {
+    "no-unused-vars": "warn",
+    "prefer-const": "error",
+    "no-console": "warn",
+    "react/prop-types": "off"
+  }
+}
+
+
